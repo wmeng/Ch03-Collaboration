@@ -21,7 +21,8 @@ public class GitDemo {
         demo.description = "Version control with Git is fun and easy.";
         demo.displayDescription();
 
-        // Additional generic changes
-        System.out.println("Bye!");
+        // Make another change
+        demo.description = "Changes for rebase";
+        demo.displayDescription();
     }
 }
