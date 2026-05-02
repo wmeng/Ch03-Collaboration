@@ -11,6 +11,11 @@ public class GitDemo {
         System.out.println("Description: " + description);
     }
 
+    public void setAndDisplayDescription(String description) {
+        this.description = description;
+        System.out.println("Description: " + description);
+    }
+
     public static void main(String[] args) {
         GitDemo demo = new GitDemo("Hello, Git!");
 
