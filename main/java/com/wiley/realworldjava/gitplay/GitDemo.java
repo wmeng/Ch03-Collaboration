@@ -14,6 +14,9 @@ public class GitDemo {
     public static void main(String[] args) {
         GitDemo demo = new GitDemo("Hello, Git!");
 
+        demo.description = "Continuing on branch";
+        demo.displayDescription();;
+        
         // Display the initial description
         demo.displayDescription();
 
